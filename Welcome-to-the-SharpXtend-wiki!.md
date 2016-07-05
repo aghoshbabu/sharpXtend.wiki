@@ -1,0 +1,1 @@
+SharpXtend is a C# class library that provides useful functionalities and extension methods you can easily integrate into new/existing projects and save a bit of time everytime! 
